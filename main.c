@@ -1,10 +1,3 @@
-/*
-Name: Abdalfatah Marwan Dawoud
-ID: 1231540
-Section 1
-Dr. Ala Hashesh
-*/
-
 
 #include <stdio.h>
 #include <stdlib.h>
