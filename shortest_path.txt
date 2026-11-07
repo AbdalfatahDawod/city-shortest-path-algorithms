@@ -1,0 +1,12 @@
+Source: Haifa
+Destination: Jenin
+
+Shortest path using Dijkstra Algorithm:
+Path: Haifa -> (40) -> Hadera -> (18) -> Netanya -> (28) -> TelAviv -> (6) -> Jaffa -> (18) -> Lod -> (4) -> Ramla -> (15) -> Latrun -> (25) -> Jerusalem -> (12) -> Qalandia -> (10) -> Ramallah -> (30) -> Za'tara -> (8) -> Beita -> (6) -> Huwwara -> (9) -> Nablus -> (18) -> AlFar'a -> (9) -> Tubas -> (12) -> Zababdeh -> (7) -> Qabatiya -> (8) -> Burqin -> (5) -> Jenin
+Total Distance: 288 km
+Time: 5.190000 sec
+
+Shortest path using BFS Algorithm:
+Path: Haifa -> (40) -> Hadera -> (18) -> Netanya -> (28) -> TelAviv -> (6) -> Jaffa -> (18) -> Lod -> (4) -> Ramla -> (15) -> Latrun -> (25) -> Jerusalem -> (12) -> Qalandia -> (10) -> Ramallah -> (30) -> Za'tara -> (8) -> Beita -> (6) -> Huwwara -> (9) -> Nablus -> (18) -> AlFar'a -> (9) -> Tubas -> (12) -> Zababdeh -> (7) -> Qabatiya -> (8) -> Burqin -> (5) -> Jenin
+Total Distance: 288 km
+Time: 2.470000 sec
